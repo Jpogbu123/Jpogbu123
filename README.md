@@ -1,39 +1,24 @@
-<h1 align="center">Hi 👋, I'm Joy Eneotse Ogbu</h1>
-<h3 align="center">A passionate Soc Analyst  dedicated to making the digital world safer. My repository is where technical skills meet creativity, so feel free to explore and collaborate!</h3>
+### Hi, I'm Joy Eneotse Ogbu 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jpogbu123" alt="jpogbu123" /></a> </p>
+**IT Specialist** | **ISC2 Certified in Cybersecurity (CC)** | **M.Sc. IT Candidate** | **Cyber Girls Alumni**
 
-- 💬 Ask me about **Cybersecurity, Playbooks and Vulnerability assessment**
+I focus on the practical bridge between **IT Operations** and **Cybersecurity Governance, Risk & Compliance (GRC)**—turning day-to-day system administration, asset management, and user support into clear, documented security controls aligned with **NIST CSF 2.0**.
 
-- 📫 How to reach me **ogbujoy154@gmail.com**
+---
 
-🔐 Who Am I?
+#### 🔎 Current Focus
+- **Framework:** NIST CSF 2.0 (mapping IT operations to *Govern, Identify, Protect, Detect, Respond, and Recover*)
+- **GRC Artifacts:** Risk Registers, Treatment Plans, Acceptable Use & Access Control Policies
+- **IT Operations:** Microsoft 365 / Google Workspace administration, endpoint hygiene, asset lifecycle tracking, and clear user documentation
 
-🔧 ISC2 CC Certified | Cyber Girls Alumni
+---
 
-🔒 Experienced in Vulnerability Assessment, Risk Analysis, and Incident Response
+#### 📂 Featured Portfolio
+- **[`grc-it-security-portfolio`](https://github.com/Jpogbu123/grc-it-security-portfolio)** — Practical GRC templates, a mock 50-person company Risk Register, and NIST CSF 2.0 policy mappings.
 
-🔮 Soc Analysis Enthusiast skilled in tools like Wazuh, Splunk, and Wireshark
+---
 
-🚀 Proficient in Linux, Windows, and using Nmap for network security
-
-🔄 What I Do
-
-Digital Forensics (DFIR): Recover and analyze data to uncover cyber threats.
-
-Threat Intelligence: Proactively detect and defend against cyberattacks using OSINT tools like Shodan and Maltego.
-
-SIEM Expertise: Skilled at leveraging SIEM tools to monitor and detect anomalies in real-time.
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/joy-ogbu-0aaa1b237/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/joy-ogbu-0aaa1b237/" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jpogbu123&show_icons=true&locale=en&layout=compact" alt="jpogbu123" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jpogbu123&show_icons=true&locale=en" alt="jpogbu123" /></p>
+#### 📫 Connect
+- **Email:** ogbujoy753@gmail.com
+- **LinkedIn:** [Add your LinkedIn URL here]
+- **Certifications:** ISC2 CC | Google IT Support
