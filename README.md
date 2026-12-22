@@ -1,6 +1,6 @@
 ### Hi, I'm Joy Eneotse Ogbu 👋
 
-**IT Specialist** | **ISC2 Certified in Cybersecurity (CC)** | **M.Sc. IT Candidate** | **Cyber Girls Alumni**
+**IT Specialist** | **ISC2 Certified in Cybersecurity (CC)** | **Cyber Girls Alumni**
 
 I focus on the practical bridge between **IT Operations** and **Cybersecurity Governance, Risk & Compliance (GRC)**—turning day-to-day system administration, asset management, and user support into clear, documented security controls aligned with **NIST CSF 2.0**.
 
@@ -20,5 +20,5 @@ I focus on the practical bridge between **IT Operations** and **Cybersecurity Go
 
 #### 📫 Connect
 - **Email:** ogbujoy753@gmail.com
-- **LinkedIn:** [Add your LinkedIn URL here]
+- **LinkedIn:** Joy ogbu
 - **Certifications:** ISC2 CC | Google IT Support
